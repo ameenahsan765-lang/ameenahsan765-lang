@@ -31,7 +31,7 @@ TKM College of Engineering, Kollam
 
 ### Connect With Me
 - LinkedIn: https://linkedin.com/in/ameen-ahsan-kp-399038291
-- GitHub: https://github.com/YOUR_USERNAME
+- GitHub: https://github.com/ameenahsan765-lang
 
 ---
 *Learning continuously. Building projects. Turning data into insights.*
